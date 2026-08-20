@@ -1,0 +1,85 @@
+﻿@model FoodOrderSystem.Models.Menu
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body { padding: 30px; background-color: #f4f7f6; font-family: 'Segoe UI', sans-serif; }
+        .form-card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        .btn-update { background-color: #e67e22; border: none; color: white; padding: 10px 25px; }
+        .btn-update:hover { background-color: #d35400; color: white; }
+        .current-img { border-radius: 8px; border: 1px solid #ddd; margin-bottom: 10px; }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 style="color: #2d4373;">Edit Food Item</h2>
+        <a asp-action="ManageMenu" class="btn btn-outline-secondary btn-sm">Cancel</a>
+    </div>
+
+    @* Added enctype for file upload *@
+    <form asp-action="EditItem" method="post" enctype="multipart/form-data">
+        <input type="hidden" asp-for="Id" />
+        @* Crucial: Also keep track of the existing ImagePath *@
+        <input type="hidden" asp-for="ImagePath" />
+
+        <div class="mb-3">
+            <label asp-for="ItemName" class="form-label">Dish Name</label>
+            <input asp-for="ItemName" class="form-control" />
+            <span asp-validation-for="ItemName" class="text-danger"></span>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="Category" class="form-label">Category</label>
+                <select asp-for="Category" class="form-select">
+                    <option value="Starters">Starters</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Beverages">Beverages</option>
+                    <option value="Desserts">Desserts</option>
+                </select>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Price" class="form-label">Price ($)</label>
+                <input asp-for="Price" type="number" step="0.01" class="form-control" />
+            </div>
+        </div>
+
+        @* Image Section with Preview *@
+        <div class="mb-3">
+            <label class="form-label">Update Image (Leave blank to keep current)</label>
+            <div class="mb-2">
+                @if (!string.IsNullOrEmpty(Model.ImagePath))
+                {
+                    <p class="small text-muted mb-1">Current Image:</p>
+                    <img src="~/images/@Model.ImagePath" width="100" height="100" class="current-img" style="object-fit: cover;" />
+                }
+            </div>
+            <input type="file" name="imageFile" class="form-control" accept="image/*" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Description" class="form-label">Description</label>
+            <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="form-check mb-4">
+            <input asp-for="IsAvailable" class="form-check-input" type="checkbox">
+            <label asp-for="IsAvailable" class="form-check-label">Available for Ordering</label>
+        </div>
+
+        <div class="text-end">
+            <button type="submit" class="btn btn-update">Update Item</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

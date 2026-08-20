@@ -1,0 +1,28 @@
+﻿@model IEnumerable<FoodOrderSystem.Models.Customer>
+@{
+    Layout = null;
+}
+<body class="p-4">
+    <h2>Registered Customers</h2>
+    <table class="table table-hover mt-3">
+        <thead class="table-dark">
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Mobile</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var cust in Model)
+            {
+                <tr>
+                    <td>@cust.Id</td>
+                    <td>@cust.Name</td>
+                    <td>@cust.Email</td>
+                    <td>@cust.Phone</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</body>

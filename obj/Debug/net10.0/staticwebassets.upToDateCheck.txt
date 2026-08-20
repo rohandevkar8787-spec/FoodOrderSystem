@@ -1,0 +1,168 @@
+wwwroot\css\site.css
+wwwroot\favicon.ico
+wwwroot\js\site.js
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+wwwroot\lib\bootstrap\LICENSE
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+wwwroot\lib\jquery-validation\dist\additional-methods.js
+wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.js
+wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+wwwroot\lib\jquery-validation\LICENSE.md
+wwwroot\lib\jquery\dist\jquery.js
+wwwroot\lib\jquery\dist\jquery.min.js
+wwwroot\lib\jquery\dist\jquery.min.map
+wwwroot\lib\jquery\dist\jquery.slim.js
+wwwroot\lib\jquery\dist\jquery.slim.min.js
+wwwroot\lib\jquery\dist\jquery.slim.min.map
+wwwroot\lib\jquery\LICENSE.txt
+wwwroot\images\8ace8800-c2d2-4149-99b3-f6600fc7afd5.png
+wwwroot\images\9c4e5a50-9e75-46f5-b3c9-cf0e5d8cda69.png
+wwwroot\images\be1c2eeb-3d13-4d4a-9540-7ef23533a084.jpg
+wwwroot\images\d8badca8-a517-49eb-92cd-a0a0f41e7e62.jpg
+wwwroot\images\070a72b7-78a3-41e3-ae42-a5bf8250db1c.jfif
+wwwroot\images\8dba215c-5cb6-4d74-9cd1-df86d60eeaed.jpg
+wwwroot\images\42f8d50c-dfef-44c7-b147-d26942d372dd.jpg
+wwwroot\images\857004ab-6172-45ad-8ced-64af56f692cf.jfif
+wwwroot\images\858d8f5b-ccfe-403d-8b20-6cbf712b5041.jpeg
+wwwroot\images\bbbc527a-ec5f-4733-996f-da42a40228b2.png
+wwwroot\images\6c69800c-85fc-442f-aecd-de23b941d2a8.jpg
+wwwroot\images\4cfa29d4-dcc5-406f-ad22-7953bfcdbdeb.jfif
+wwwroot\images\6781b507-a2d0-46b2-aa86-03dcfba9cadf.jpg
+wwwroot\images\38c35087-7a18-4269-9d07-0b3aadb9fdb7.avif
+wwwroot\images\53a3ddb1-684b-4f8e-95c7-409a7130b800.jpeg
+wwwroot\images\300c901f-909e-4302-96b3-48f15c7debf3.jpg
+wwwroot\images\64f86bcf-5798-46c5-acb9-7359e983b844.jpeg
+wwwroot\images\718614da-1bab-4cdf-b518-ae1edf0f70e3.webp
+wwwroot\images\df346bea-b407-411f-ba66-fe378ee033b9.jpeg
+wwwroot\images\29431877-67ff-4fd3-b222-b1f4fb3a9d40.webp
+wwwroot\images\e83bf547-0669-446b-a7ea-f68f06fdbc44.jpeg
+wwwroot\images\e6459dfc-f893-4d52-ba56-af2e6b4788b5.jpg
+wwwroot\images\84424eb9-58ad-4c83-9bee-0828289d9544.webp
+wwwroot\images\0001cdbb-1770-4ee2-83cc-348464620954.webp
+wwwroot\images\2888ed4d-a463-4b1a-90db-67f9d36c9bc5.webp
+wwwroot\images\6ac04206-b453-4702-8354-ba956d1fd356.jpeg
+wwwroot\images\e2499a1d-b75a-490c-84e1-2dc9eddfa8e3.webp
+wwwroot\images\4299bf5e-b6e3-452f-84aa-c4e4d0293893.webp
+wwwroot\images\56dffd0d-1750-4205-a5fa-5acdb8a200be.jpeg
+wwwroot\images\d33a406a-7ea4-4d26-9d52-b61d90ed7213.jpeg
+wwwroot\images\79884d1f-3db3-482f-98a0-3ff4146578e1.jpg
+wwwroot\images\1c109b3d-2bb8-4f52-bd1e-db31bdada30e.webp
+wwwroot\images\46e60225-8853-4cb5-befc-0edbcd7c24aa.jpeg
+wwwroot\images\fb8e5ec7-3141-4d5f-bf00-6145becd1bc7.jpg
+wwwroot\images\d9cb0df5-2063-4cb8-a077-102eb7e0b933.jpg
+wwwroot\images\fa2eabca-01d9-4fff-9b03-af34d2e436d9.webp
+wwwroot\images\e095ed99-3842-4f22-9c4a-3e74976f1e88.jpg
+wwwroot\images\6fa9f568-82dd-4955-a130-f72767c14ce8.jpg
+wwwroot\images\a0ba74cb-b114-4cf9-b2f9-37d52df5f287.webp
+wwwroot\images\a341bfcd-8b44-4c37-8e6a-9c3925ccd2bd.webp
+wwwroot\images\8baab02d-4d10-41ca-9659-5e5a2a64dae8.webp
+wwwroot\images\e3784b30-12be-4a7e-bc90-398de99e9402.webp
+wwwroot\images\0e1f230a-f43d-4ac4-b52d-aa6e44c4b601.jpeg
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\css\site.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\favicon.ico
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\js\site.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-grid.rtl.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-reboot.rtl.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap-utilities.rtl.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\css\bootstrap.rtl.min.css.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.bundle.min.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.esm.min.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\bootstrap\dist\js\bootstrap.min.js.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation-unobtrusive\dist\jquery.validate.unobtrusive.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation-unobtrusive\LICENSE.txt
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation\dist\additional-methods.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation\dist\additional-methods.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation\dist\jquery.validate.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation\dist\jquery.validate.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery-validation\LICENSE.md
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.min.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.slim.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.slim.min.js
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\dist\jquery.slim.min.map
+C:\Users\rohan\Online Food Ordering System\FoodOrderSystem\wwwroot\lib\jquery\LICENSE.txt

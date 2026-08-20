@@ -1,0 +1,39 @@
+﻿@model IEnumerable<FoodOrderSystem.Models.Order>
+@{
+    Layout = null;
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+</head>
+<body class="p-4">
+    <h3>Order History</h3>
+    <hr>
+    @if (Model != null && Model.Any())
+    {
+        @foreach (var order in Model)
+        {
+            <div class="card mb-3 shadow-sm">
+                <div class="card-header d-flex justify-content-between">
+                    <span><strong>Order #@order.Id</strong> - @order.OrderDate.ToShortDateString()</span>
+                    <span class="badge bg-success">@order.Status</span>
+                </div>
+                <div class="card-body">
+                    <ul>
+                        @foreach (var item in order.OrderItems)
+                        {
+                            <li>@item.Quantity x @item.Menu.ItemName ($@item.Price)</li>
+                        }
+                    </ul>
+                    <p class="fw-bold mb-0">Total: $@order.TotalAmount.ToString("F2")</p>
+                </div>
+            </div>
+        }
+    }
+    else
+    {
+        <p class="text-muted">You haven't placed any orders yet.</p>
+    }
+</body>
+</html>

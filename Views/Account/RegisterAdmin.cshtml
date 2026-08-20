@@ -1,0 +1,39 @@
+﻿@model FoodOrderSystem.Models.Admin
+@{
+    ViewData["Title"] = "Admin Registration";
+}
+
+<h2 class="text-danger">Admin Registration</h2>
+<hr />
+<div class="row">
+    <div class="col-md-4">
+        <form asp-action="RegisterAdmin" method="post">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            
+            <div class="form-group">
+                <label asp-for="Name"></label>
+                <input asp-for="Name" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Phone"></label>
+                <input asp-for="Phone" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Email"></label>
+                <input asp-for="Email" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Username"></label>
+                <input asp-for="Username" class="form-control" />
+            </div>
+            <div class="form-group">
+                <label asp-for="Password"></label>
+                <input asp-for="Password" type="password" class="form-control" />
+            </div>
+            <br />
+            <button type="submit" class="btn btn-danger">Register Admin</button>
+        </form>
+        <hr />
+        <p><a asp-action="AdminLogin">Back to Admin Login</a></p>
+    </div>
+</div>

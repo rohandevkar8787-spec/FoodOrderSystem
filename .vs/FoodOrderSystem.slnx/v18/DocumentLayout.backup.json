@@ -1,0 +1,796 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:controllers\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:controllers\\customercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\home.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\reports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\managecustomers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\managecustomers.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\manageorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\manageorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\viewmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\viewmenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\payment.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\orderconfirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\myorders.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\cart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\customer\\aboutus.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\profile.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415114409_AddOrderAndBillSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415114409_AddOrderAndBillSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415113950_AddOrderSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415113950_AddOrderSystem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415112018_AddCartTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415112018_AddCartTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415110559_AddImagePathToMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415110559_AddImagePathToMenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105451_AddMenuTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415105451_AddMenuTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105322_AddMenuTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415105322_AddMenuTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101736_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415101736_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101651_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415101651_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101554_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:Migrations\\20260415101554_InitialCreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\migrations\\20260415114544_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:migrations\\20260415114544_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\managemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\managemenu.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\bill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\cart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\menu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\edititem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\additem.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\admin\\messages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\admin\\messages.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\account\\registeradmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\account\\registeradmin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\account\\customerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\account\\customerlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\account\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\views\\account\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:views\\account\\adminlogin.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|c:\\users\\rohan\\online food ordering system\\foodordersystem\\models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC4DF264-2D91-5CF1-79F0-1F193C41D1D4}|FoodOrderSystem.csproj|solutionrelative:models\\admin.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AccountController.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "Controllers\\AccountController.cs",
+              "ViewState": "AgIAACsAAAAAAAAAAAAUwCIAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:20:06.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "CustomerController.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\CustomerController.cs",
+              "RelativeDocumentMoniker": "Controllers\\CustomerController.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\CustomerController.cs",
+              "RelativeToolTip": "Controllers\\CustomerController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABEAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:26:53.01Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ManageCustomers.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageCustomers.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageCustomers.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageCustomers.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageCustomers.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvxcAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:43:23.896Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Home.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Home.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Home.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Home.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAABtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:45:47.417Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Dashboard.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAADwvyMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:28:06.942Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Home.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Home.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Home.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Home.cshtml",
+              "ViewState": "AgIAAAQAAAAAAAAAAADwvxoAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:43:00.844Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\AdminController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AdminController.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Controllers\\AdminController.cs",
+              "RelativeToolTip": "Controllers\\AdminController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:27:15.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACEAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:15:13.657Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Profile.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAADIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:27:11.71Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ViewMenu.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\ViewMenu.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\ViewMenu.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\ViewMenu.cshtml",
+              "RelativeToolTip": "Views\\Customer\\ViewMenu.cshtml",
+              "ViewState": "AgIAAEcAAAAAAAAAAADwv1gAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:46:09.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AboutUs.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\AboutUs.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AboutUs.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDYAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:45:30.393Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ManageOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageOrders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageOrders.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageOrders.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageOrders.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAADwvx8AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:44:21.527Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Reports.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Reports.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Reports.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Reports.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Reports.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAADwvz0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:44:37.104Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Dashboard.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Dashboard.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Dashboard.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAADEAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:29:39.617Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Payment.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Payment.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Payment.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Payment.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Payment.cshtml",
+              "ViewState": "AgIAACQAAAAAAAAAAADwvz4AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T11:52:44.724Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OrderConfirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\OrderConfirmation.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\OrderConfirmation.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\OrderConfirmation.cshtml",
+              "RelativeToolTip": "Views\\Customer\\OrderConfirmation.cshtml",
+              "ViewState": "AgIAAAoAAAAAAAAAAADwvxsAAABqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T11:47:34.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "MyOrders.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\MyOrders.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\MyOrders.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\MyOrders.cshtml",
+              "RelativeToolTip": "Views\\Customer\\MyOrders.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAADwvxMAAABHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:46:31.807Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Cart.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Cart.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\Cart.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\Cart.cshtml",
+              "RelativeToolTip": "Views\\Customer\\Cart.cshtml",
+              "ViewState": "AgIAAE8AAAAAAAAAAADwv10AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T11:26:10.691Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AboutUs.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\AboutUs.cshtml",
+              "RelativeDocumentMoniker": "Views\\Customer\\AboutUs.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Customer\\AboutUs.cshtml",
+              "RelativeToolTip": "Views\\Customer\\AboutUs.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-16T09:32:37.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Profile.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Profile.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Profile.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Profile.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Profile.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAADwvzQAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:45:15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ManageMenu.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageMenu.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\ManageMenu.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\ManageMenu.cshtml",
+              "RelativeToolTip": "Views\\Admin\\ManageMenu.cshtml",
+              "ViewState": "AgIAADgAAAAAAAAAAAAUwFAAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:44:01.323Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "20260415114544_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415114544_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415114544_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415114544_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260415114544_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:45:45.101Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260415114409_AddOrderAndBillSystem.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415114409_AddOrderAndBillSystem.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415114409_AddOrderAndBillSystem.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415114409_AddOrderAndBillSystem.cs",
+              "RelativeToolTip": "Migrations\\20260415114409_AddOrderAndBillSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:44:09.274Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\OrderItem.cs",
+              "RelativeToolTip": "Models\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:37:25.302Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:35:03.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Bill.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Bill.cs",
+              "RelativeDocumentMoniker": "Models\\Bill.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Bill.cs",
+              "RelativeToolTip": "Models\\Bill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:37:50.738Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "20260415113950_AddOrderSystem.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415113950_AddOrderSystem.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415113950_AddOrderSystem.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415113950_AddOrderSystem.cs",
+              "RelativeToolTip": "Migrations\\20260415113950_AddOrderSystem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:39:51.099Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Cart.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Cart.cs",
+              "RelativeDocumentMoniker": "Models\\Cart.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Cart.cs",
+              "RelativeToolTip": "Models\\Cart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:19:06.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Menu.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Menu.cs",
+              "RelativeDocumentMoniker": "Models\\Menu.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Menu.cs",
+              "RelativeToolTip": "Models\\Menu.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBQAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:52:44.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwBsAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:11:25.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "20260415112018_AddCartTable.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415112018_AddCartTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415112018_AddCartTable.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415112018_AddCartTable.cs",
+              "RelativeToolTip": "Migrations\\20260415112018_AddCartTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:20:18.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "EditItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\EditItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\EditItem.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\EditItem.cshtml",
+              "RelativeToolTip": "Views\\Admin\\EditItem.cshtml",
+              "ViewState": "AgIAADwAAAAAAAAAAAAUwE0AAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T11:02:27.043Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "20260415105322_AddMenuTable.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105322_AddMenuTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415105322_AddMenuTable.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105322_AddMenuTable.cs",
+              "RelativeToolTip": "Migrations\\20260415105322_AddMenuTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:53:23.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "AddItem.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\AddItem.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\AddItem.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\AddItem.cshtml",
+              "RelativeToolTip": "Views\\Admin\\AddItem.cshtml",
+              "ViewState": "AgIAADEAAAAAAAAAAADwv0sAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:58:38.215Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "20260415110559_AddImagePathToMenu.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415110559_AddImagePathToMenu.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415110559_AddImagePathToMenu.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415110559_AddImagePathToMenu.cs",
+              "RelativeToolTip": "Migrations\\20260415110559_AddImagePathToMenu.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T11:05:59.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "20260415105451_AddMenuTable.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105451_AddMenuTable.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415105451_AddMenuTable.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415105451_AddMenuTable.cs",
+              "RelativeToolTip": "Migrations\\20260415105451_AddMenuTable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:54:52.159Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Messages.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Messages.cshtml",
+              "RelativeDocumentMoniker": "Views\\Admin\\Messages.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Admin\\Messages.cshtml",
+              "RelativeToolTip": "Views\\Admin\\Messages.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:44:54.031Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:10:10.4Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "RegisterAdmin.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\RegisterAdmin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\RegisterAdmin.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\RegisterAdmin.cshtml",
+              "RelativeToolTip": "Views\\Account\\RegisterAdmin.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAswCYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:23:29.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CustomerLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\CustomerLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\CustomerLogin.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\CustomerLogin.cshtml",
+              "RelativeToolTip": "Views\\Account\\CustomerLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:21:17.646Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\Register.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\Register.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\Register.cshtml",
+              "RelativeToolTip": "Views\\Account\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:24:21.726Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABgAAAAAAAAAAAAAACsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:34:32.519Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "AdminLogin.cshtml",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\AdminLogin.cshtml",
+              "RelativeDocumentMoniker": "Views\\Account\\AdminLogin.cshtml",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Views\\Account\\AdminLogin.cshtml",
+              "RelativeToolTip": "Views\\Account\\AdminLogin.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-04-15T10:21:46.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "20260415101736_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101736_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415101736_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101736_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260415101736_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:17:36.573Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "20260415101651_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101651_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415101651_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101651_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260415101651_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:16:51.718Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "20260415101554_InitialCreate.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101554_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Migrations\\20260415101554_InitialCreate.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Migrations\\20260415101554_InitialCreate.cs",
+              "RelativeToolTip": "Migrations\\20260415101554_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:15:55.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-15T10:13:53.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Admin.cs",
+              "DocumentMoniker": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Admin.cs",
+              "RelativeDocumentMoniker": "Models\\Admin.cs",
+              "ToolTip": "C:\\Users\\rohan\\Online Food Ordering System\\FoodOrderSystem\\Models\\Admin.cs",
+              "RelativeToolTip": "Models\\Admin.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-15T10:10:36.805Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

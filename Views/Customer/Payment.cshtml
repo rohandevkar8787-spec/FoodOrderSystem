@@ -1,0 +1,63 @@
+﻿@{ Layout = null; }
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body { background: #f4f7f6; display: flex; align-items: center; justify-content: center; height: 100vh; font-family: sans-serif; }
+        .pay-card { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.1); text-align: center; width: 400px; }
+        .loader { display: none; border: 5px solid #f3f3f3; border-top: 5px solid #e67e22; border-radius: 50%; width: 50px; height: 50px; animation: spin 1s linear infinite; margin: 20px auto; }
+        @@keyframes spin { 0% { transform: rotate(0deg); } 100% { transform: rotate(360deg); } }
+        .qr-code { background: #eee; padding: 10px; border-radius: 10px; margin-bottom: 20px; }
+    </style>
+</head>
+<body>
+
+<div class="pay-card" id="mainContent">
+    <h3 style="color: #2d4373;">Scan to Pay</h3>
+    <p class="text-muted">Amount to Pay: <strong>$@ViewBag.Amount</strong></p>
+    
+    <div class="qr-code">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=200x200&data=upi://pay?pa=@ViewBag.UpiId&am=@ViewBag.Amount&cu=INR" alt="QR Code" />
+    </div>
+
+    <p class="small text-danger">Do not refresh this page during payment.</p>
+    
+    <div id="loader" class="loader"></div>
+    <p id="statusText" class="fw-bold text-primary"></p>
+
+    <button id="confirmBtn" class="btn btn-success w-100 py-2 fw-bold" onclick="processPayment()">Confirm Payment Done</button>
+</div>
+
+<script>
+    function processPayment() {
+        // 1. UI Changes
+        document.getElementById('confirmBtn').style.display = 'none';
+        document.getElementById('loader').style.display = 'block';
+        document.getElementById('statusText').innerText = "Verifying Transaction...";
+
+        // 2. Start 3 Second Loop/Delay
+        setTimeout(function() {
+            // 3. Call the Controller to place the order
+            fetch('/Customer/ProcessFinalOrder', { method: 'POST' })
+            .then(response => response.json())
+            .then(data => {
+                if(data.success) {
+                    document.getElementById('statusText').innerText = "Payment Successful!";
+                    document.getElementById('statusText').style.color = "green";
+                    
+                    // Small delay before showing receipt
+                    setTimeout(() => {
+                        window.location.href = '/Customer/OrderConfirmation/' + data.orderId;
+                    }, 1000);
+                } else {
+                    alert("Something went wrong. Please try again.");
+                    location.reload();
+                }
+            });
+        }, 3000); // 3 Seconds
+    }
+</script>
+
+</body>
+</html>

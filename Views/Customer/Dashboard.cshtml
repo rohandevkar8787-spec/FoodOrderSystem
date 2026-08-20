@@ -1,0 +1,56 @@
+﻿@{ Layout = null; }
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Customer Dashboard</title>
+    <style>
+        /* Styles same as admin, but changing colors */
+        body { margin: 0; font-family: 'Arial', sans-serif; background-color: #fff; height: 100vh; overflow: hidden; }
+        .header { background-color: #e67e22; padding: 15px 0; text-align: center; font-size: 30px; position: fixed; top: 0; left: 0; width: 100%; z-index: 999; color: white; }
+        .sidebar { height: 100%; width: 0; position: fixed; top: 0; left: 0; background-color: #d35400; overflow-y: auto; transition: 0.5s; padding-top: 60px; z-index: 1000; }
+        .sidebar.open { width: 250px; }
+        .sidebar a { padding: 12px 28px; text-decoration: none; font-size: 18px; color: white; display: block; transition: 0.3s; }
+        .sidebar a:hover { background-color: #e67e22; }
+        .sidebar-toggle-btn { font-size: 30px; position: fixed; top: 15px; left: 20px; z-index: 1001; cursor: pointer; color: white; }
+        .main { padding-top: 70px; height: calc(100vh - 70px); width: 100%; }
+        iframe { width: 100%; height: 100%; border: none; }
+        .overlay { display: none; position: fixed; top: 0; left: 0; height: 100%; width: 100%; background: rgba(0,0,0,0.5); z-index: 998; }
+        .overlay.show { display: block; }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <span class="sidebar-toggle-btn" onclick="toggleSidebar()">&#9776;</span>
+        Foodie Dashboard
+    </div>
+
+    <div id="mySidebar" class="sidebar">
+        <a asp-action="Home" target="main-frame">Home</a>
+        <a asp-action="ViewMenu" target="main-frame">Browse Menu</a>
+        <a asp-controller="Customer" asp-action="Cart" target="main-frame">My Cart</a>
+        <a asp-action="MyOrders" target="main-frame">My Orders</a>
+        <a asp-action="Profile" target="main-frame">My Profile</a>
+        <a asp-action="AboutUs" target="main-frame">About Us</a>
+        <a asp-controller="Account" asp-action="CustomerLogin" target="_top">Logout</a>
+    </div>
+
+    <div id="overlay" class="overlay" onclick="closeSidebar()"></div>
+
+    <main class="main">
+        <iframe name="main-frame" src="@Url.Action("Home", "Customer")"></iframe>
+    </main>
+
+    <script>
+        function toggleSidebar() {
+            document.getElementById('mySidebar').classList.toggle('open');
+            document.getElementById('overlay').classList.toggle('show');
+        }
+        function closeSidebar() {
+            document.getElementById('mySidebar').classList.remove('open');
+            document.getElementById('overlay').classList.remove('show');
+        }
+    </script>
+</body>
+</html>

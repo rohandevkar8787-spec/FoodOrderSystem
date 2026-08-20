@@ -1,0 +1,76 @@
+﻿@model FoodOrderSystem.Models.Menu
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body { padding: 30px; background-color: #f4f7f6; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .form-card { background: white; padding: 30px; border-radius: 15px; box-shadow: 0 10px 25px rgba(0,0,0,0.1); max-width: 600px; margin: auto; }
+        .btn-save { background-color: #2d4373; border: none; color: white; padding: 10px 25px; }
+        .btn-save:hover { background-color: #3b5998; color: white; }
+    </style>
+</head>
+<body>
+
+<div class="form-card">
+    <div class="d-flex justify-content-between align-items-center mb-4">
+        <h2 style="color: #2d4373;">Add New Food Item</h2>
+        <a asp-action="ManageMenu" class="btn btn-outline-secondary btn-sm">Back to List</a>
+    </div>
+
+    @* Added enctype for file upload *@
+    <form asp-action="AddItem" method="post" enctype="multipart/form-data">
+        <div class="mb-3">
+            <label asp-for="ItemName" class="form-label">Dish Name</label>
+            <input asp-for="ItemName" class="form-control" placeholder="e.g. Margherita Pizza" />
+            <span asp-validation-for="ItemName" class="text-danger"></span>
+        </div>
+
+        <div class="row">
+            <div class="col-md-6 mb-3">
+                <label asp-for="Category" class="form-label">Category</label>
+                <select asp-for="Category" class="form-select">
+                    <option value="">-- Select Category --</option>
+                    <option value="Starters">Starters</option>
+                    <option value="Main Course">Main Course</option>
+                    <option value="Beverages">Beverages</option>
+                    <option value="Desserts">Desserts</option>
+                </select>
+                <span asp-validation-for="Category" class="text-danger"></span>
+            </div>
+            <div class="col-md-6 mb-3">
+                <label asp-for="Price" class="form-label">Price ($)</label>
+                <input asp-for="Price" type="number" step="0.01" class="form-control" />
+                <span asp-validation-for="Price" class="text-danger"></span>
+            </div>
+        </div>
+
+        @* Image Upload Field *@
+        <div class="mb-3">
+            <label class="form-label">Item Image</label>
+            <input type="file" name="imageFile" class="form-control" accept="image/*" />
+        </div>
+
+        <div class="mb-3">
+            <label asp-for="Description" class="form-label">Description</label>
+            <textarea asp-for="Description" class="form-control" rows="3"></textarea>
+        </div>
+
+        <div class="form-check mb-4">
+            <input asp-for="IsAvailable" class="form-check-input" type="checkbox" checked>
+            <label asp-for="IsAvailable" class="form-check-label">Available for Ordering</label>
+        </div>
+
+        <div class="text-end">
+            <button type="submit" class="btn btn-save">Save Food Item</button>
+        </div>
+    </form>
+</div>
+
+</body>
+</html>

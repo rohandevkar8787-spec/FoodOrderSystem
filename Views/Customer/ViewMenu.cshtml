@@ -1,0 +1,110 @@
+﻿@model IEnumerable<FoodOrderSystem.Models.Menu>
+
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <style>
+        body { padding: 20px; background-color: #fdfdfd; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        
+        .menu-grid { 
+            display: grid; 
+            grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); 
+            gap: 25px; 
+            padding: 20px 0;
+        }
+
+        .food-card {
+            background: white;
+            border: none;
+            border-radius: 15px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .food-card:hover {
+            transform: translateY(-10px);
+        }
+
+        .food-image {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .food-info { padding: 15px; }
+        .food-price { color: #e67e22; font-weight: bold; font-size: 1.2rem; }
+        
+        .btn-add { 
+            background: #e67e22; 
+            border: none; 
+            color: white; 
+            padding: 8px 25px; 
+            border-radius: 20px;
+            font-weight: bold;
+        }
+        
+        .btn-add:hover { background: #d35400; color: white; }
+
+        .category-badge {
+            font-size: 0.7rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2 class="mb-2">Available Menu</h2>
+        <p class="text-muted">Freshly prepared delicious meals delivered to your door.</p>
+        <hr />
+
+        <div class="menu-grid">
+            @if (Model != null && Model.Any())
+            {
+                foreach (var item in Model)
+                {
+                    <div class="food-card">
+                        @if (!string.IsNullOrEmpty(item.ImagePath))
+                        {
+                            <img src="~/images/@item.ImagePath" class="food-image" alt="@item.ItemName">
+                        }
+                        else
+                        {
+                            <img src="https://via.placeholder.com/300x180?text=No+Image" class="food-image" alt="No Image">
+                        }
+
+                        <div class="food-info">
+                            <span class="category-badge">@item.Category</span>
+                            <h4 class="mt-1">@item.ItemName</h4>
+                            <p class="small text-muted">@item.Description</p>
+                            <p class="food-price">$@item.Price</p>
+                            
+                            @* Link to a Cart action (we will build this later) *@
+                            <a asp-controller="Customer" asp-action="AddToCart" asp-route-menuId="@item.Id" class="btn btn-add">Add to Cart</a>
+                        </div>
+                    </div>
+                }
+            }
+            else
+            {
+                <div class="col-12 text-center mt-5">
+                    <img src="https://cdn-icons-png.flaticon.com/512/2748/2748614.png" width="100" />
+                    <h4 class="mt-3 text-muted">Our kitchen is currently empty!</h4>
+                    <p>Check back later for new items.</p>
+                </div>
+            }
+        </div>
+    </div>
+
+</body>
+</html>

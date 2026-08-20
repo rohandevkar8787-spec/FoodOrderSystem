@@ -1,0 +1,36 @@
+﻿@{ Layout = null; }
+<!DOCTYPE html>
+<html>
+<head>
+   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootswatch@5.3.0/dist/flatly/bootstrap.min.css">
+    <style>
+        body { padding: 30px; background-color: #fdfdfd; font-family: 'Segoe UI', sans-serif; }
+        .hero { background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1000&q=80'); 
+                height: 300px; background-size: cover; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: white; margin-bottom: 30px; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="text-center">
+            <h1 class="display-4 fw-bold">Hungry?</h1>
+            <p class="lead">Order your favorite meals in just a few clicks.</p>
+            <a asp-action="ViewMenu" class="btn btn-warning btn-lg">Order Now</a>
+        </div>
+    </div>
+
+    <div class="row text-center">
+        <div class="col-md-4">
+            <h3>⚡ Fast Delivery</h3>
+            <p>Hot food at your doorstep within 30 minutes.</p>
+        </div>
+        <div class="col-md-4">
+            <h3>🥗 Fresh Quality</h3>
+            <p>We use only the finest ingredients for our dishes.</p>
+        </div>
+        <div class="col-md-4">
+            <h3>💳 Secure Payment</h3>
+            <p>Easy UPI payments with instant confirmation.</p>
+        </div>
+    </div>
+</body>
+</html>

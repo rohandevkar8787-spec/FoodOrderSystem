@@ -1,0 +1,32 @@
+﻿@model IEnumerable<FoodOrderSystem.Models.Order>
+@{
+    Layout = null;
+}
+<body class="p-4">
+    <h2>Customer Orders</h2>
+    <table class="table table-bordered mt-3">
+        <thead class="table-info">
+            <tr>
+                <th>Order #</th>
+                <th>Date</th>
+                <th>Total</th>
+                <th>Status</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var order in Model)
+            {
+                <tr>
+                    <td>@order.Id</td>
+                    <td>@order.OrderDate.ToShortDateString()</td>
+                    <td>$@order.TotalAmount</td>
+                    <td><span class="badge bg-warning">@order.Status</span></td>
+                    <td>
+                        <button class="btn btn-sm btn-success">Mark Completed</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</body>
