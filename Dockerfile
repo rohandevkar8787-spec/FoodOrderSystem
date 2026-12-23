@@ -13,8 +13,6 @@ WORKDIR /app
 
 COPY --from=build /app/publish .
 
-ENV ASPNETCORE_URLS=http://0.0.0.0:80
-
-EXPOSE 80
+EXPOSE 8080
 
 ENTRYPOINT ["dotnet", "FoodOrderSystem.dll"]
